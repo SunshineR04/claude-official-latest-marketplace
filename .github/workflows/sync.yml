@@ -2,7 +2,7 @@ name: Sync claude-official-latest marketplace
 
 on:
   schedule:
-    - cron: "23 3 * * *" # 每天 UTC 03:23（北京时间 11:23）
+    - cron: "23 3 * * 1" # 每周一 UTC 03:23（北京时间周一 11:23）
   workflow_dispatch:
 
 permissions:
