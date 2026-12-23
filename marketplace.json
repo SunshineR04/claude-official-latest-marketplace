@@ -1,6 +1,6 @@
 {
-  "name": "claude-official-latest",
-  "description": "Mirror of claude-plugins-official with each entry advanced to its upstream latest commit (local manual sync).",
+  "name": "claude-plugins-official",
+  "description": "Mirror of claude-plugins-official with each entry advanced to its upstream latest commit.",
   "owner": {
     "name": "Local mirror of Anthropic Claude plugins marketplace"
   },
@@ -45,7 +45,7 @@
         "source": "git-subdir",
         "url": "https://github.com/adobe/skills.git",
         "path": "plugins/creative-cloud/adobe-for-creativity",
-        "sha": "2a1f885022c5b2942578e1279f3c944c7912a234"
+        "sha": "89be673b41be2ff54aa278bf1887393b6f12e1b2"
       },
       "homepage": "https://github.com/adobe/skills/tree/main/plugins/creative-cloud/adobe-for-creativity"
     },
@@ -373,7 +373,7 @@
         "source": "git-subdir",
         "url": "https://github.com/aws/agent-toolkit-for-aws.git",
         "path": "plugins/aws-agents",
-        "sha": "a3d724ceaeef745546240d3df0542f1c459874f2"
+        "sha": "d607605503d579bd92e0ff65d920d643f16bc81c"
       },
       "homepage": "https://github.com/aws/agent-toolkit-for-aws"
     },
@@ -388,7 +388,7 @@
         "source": "git-subdir",
         "url": "https://github.com/aws/agent-toolkit-for-aws.git",
         "path": "plugins/aws-agents-for-devsecops",
-        "sha": "a3d724ceaeef745546240d3df0542f1c459874f2"
+        "sha": "d607605503d579bd92e0ff65d920d643f16bc81c"
       },
       "homepage": "https://github.com/aws/agent-toolkit-for-aws"
     },
@@ -415,7 +415,7 @@
         "source": "git-subdir",
         "url": "https://github.com/aws/agent-toolkit-for-aws.git",
         "path": "plugins/aws-core",
-        "sha": "a3d724ceaeef745546240d3df0542f1c459874f2"
+        "sha": "d607605503d579bd92e0ff65d920d643f16bc81c"
       },
       "homepage": "https://github.com/aws/agent-toolkit-for-aws"
     },
@@ -430,7 +430,7 @@
         "source": "git-subdir",
         "url": "https://github.com/aws/agent-toolkit-for-aws.git",
         "path": "plugins/aws-data-analytics",
-        "sha": "a3d724ceaeef745546240d3df0542f1c459874f2"
+        "sha": "d607605503d579bd92e0ff65d920d643f16bc81c"
       },
       "homepage": "https://github.com/aws/agent-toolkit-for-aws"
     },
@@ -457,7 +457,7 @@
         "source": "git-subdir",
         "url": "https://github.com/aws/agent-toolkit-for-aws.git",
         "path": "plugins/aws-startup-advisor",
-        "sha": "a3d724ceaeef745546240d3df0542f1c459874f2"
+        "sha": "d607605503d579bd92e0ff65d920d643f16bc81c"
       },
       "homepage": "https://github.com/aws/agent-toolkit-for-aws"
     },
@@ -1939,7 +1939,7 @@
       "source": {
         "source": "git",
         "url": "https://github.com/heygen-com/hyperframes.git",
-        "sha": "2d96e28ff3a39d8369ae182e387bc4883cb0f5d5"
+        "sha": "75bee638ed274197d31ada73945b4f3e055acb32"
       },
       "homepage": "https://hyperframes.heygen.com"
     },
@@ -3098,7 +3098,7 @@
       "source": {
         "source": "git",
         "url": "https://github.com/prisma/claude-plugin.git",
-        "sha": "2d56f3463168c1c74f6af5b3fc68565803b446a1"
+        "sha": "6d08233e82a71e5e0ef14db415f776fa25d9c7a6"
       },
       "homepage": "https://prisma.io"
     },
