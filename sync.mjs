@@ -29,9 +29,9 @@ const CHECK_ONLY = process.argv.includes("--check");
 
 const UPSTREAM_REPO = "anthropics/claude-plugins-official";
 const UPSTREAM_GIT_URL = `https://github.com/${UPSTREAM_REPO}.git`;
-const MARKETPLACE_NAME = "claude-official-latest";
+const MARKETPLACE_NAME = "claude-plugins-official";
 const MARKETPLACE_DESCRIPTION =
-  "Mirror of claude-plugins-official with each entry advanced to its upstream latest commit (local manual sync).";
+  "Mirror of claude-plugins-official with each entry advanced to its upstream latest commit.";
 const BATCH_SIZE = 20;
 
 function gh(args) {
