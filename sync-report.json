@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-23T06:16:54.486Z",
+  "syncedAt": "2026-12-23T06:20:57.002Z",
   "upstreamManifestSource": "github",
   "upstreamManifestSha": "c9308d8f85c0dd11919e9c9620743e5246980241",
   "totalUpstream": 316,
   "totalMirrored": 315,
-  "added": 315,
-  "updatedPins": 0,
+  "added": 0,
+  "updatedPins": 1,
   "removedVersionFields": 14,
   "skipped": [
     {
@@ -44,5 +44,11 @@
     }
   ],
   "warnings": [],
-  "changes": []
+  "changes": [
+    {
+      "name": "prisma",
+      "from": "2fda6e0a409c8ece047acc77989c4df9ce123977",
+      "to": "2d56f3463168c1c74f6af5b3fc68565803b446a1"
+    }
+  ]
 }

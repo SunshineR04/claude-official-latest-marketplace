@@ -3098,7 +3098,7 @@
       "source": {
         "source": "git",
         "url": "https://github.com/prisma/claude-plugin.git",
-        "sha": "2fda6e0a409c8ece047acc77989c4df9ce123977"
+        "sha": "2d56f3463168c1c74f6af5b3fc68565803b446a1"
       },
       "homepage": "https://prisma.io"
     },
