@@ -1,0 +1,48 @@
+{
+  "syncedAt": "2026-12-23T06:16:54.486Z",
+  "upstreamManifestSource": "github",
+  "upstreamManifestSha": "c9308d8f85c0dd11919e9c9620743e5246980241",
+  "totalUpstream": 316,
+  "totalMirrored": 315,
+  "added": 315,
+  "updatedPins": 0,
+  "removedVersionFields": 14,
+  "skipped": [
+    {
+      "name": "xcode",
+      "reason": "command source is not mirrorable"
+    }
+  ],
+  "validationFailed": [
+    {
+      "name": "crowdsec",
+      "repo": "crowdsecurity/crowdsec-skill",
+      "triedSha": "22af0dfc622e7daeb51e8192eabb1d3c212ecc5d",
+      "fallbackSha": "9bca8a76de2cbf5e6b70a8b2cfeadeffe53512da",
+      "manifestPath": ".claude-plugin/plugin.json"
+    },
+    {
+      "name": "dash0",
+      "repo": "dash0hq/dash0-agent-plugin",
+      "triedSha": "107bb74d6bc716a018683ce9e0274c2556f546f2",
+      "fallbackSha": "72a84179e6c64871ad5b6fceb09e00f502de415a",
+      "manifestPath": ".claude-plugin/plugin.json"
+    },
+    {
+      "name": "grafana-assistant",
+      "repo": "grafana/ai-marketplace",
+      "triedSha": "d14f37987efe7e573ee1352c9b0cf397a8424087",
+      "fallbackSha": "12be5634a492f73c189d466c5449d09b853ad7a4",
+      "manifestPath": "plugins/grafana-assistant/.claude-plugin/plugin.json"
+    },
+    {
+      "name": "teamcity-cli",
+      "repo": "JetBrains/teamcity-cli",
+      "triedSha": "e7b682e308e7f2a7a4c67360718427b2489fba95",
+      "fallbackSha": "ac6c1fd83300b2e42df48fcfff365ba03f73bb92",
+      "manifestPath": ".claude-plugin/plugin.json"
+    }
+  ],
+  "warnings": [],
+  "changes": []
+}

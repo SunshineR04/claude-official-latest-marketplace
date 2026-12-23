@@ -1,0 +1,46 @@
+name: Sync claude-official-latest marketplace
+
+on:
+  schedule:
+    - cron: "23 3 * * *" # 每天 UTC 03:23（北京时间 11:23）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Verify GitHub CLI
+        run: gh --version
+
+      - name: Sync upstream pins
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node sync.mjs
+
+      - name: Mirror manifest to .claude-plugin
+        run: |
+          mkdir -p .claude-plugin
+          cp marketplace.json .claude-plugin/marketplace.json
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add marketplace.json sync-report.json .claude-plugin/marketplace.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: sync upstream plugin pins"
+            git push
+          fi
