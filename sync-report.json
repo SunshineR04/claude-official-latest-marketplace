@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-23T06:20:57.002Z",
+  "syncedAt": "2026-12-23T06:50:10.154Z",
   "upstreamManifestSource": "github",
   "upstreamManifestSha": "c9308d8f85c0dd11919e9c9620743e5246980241",
   "totalUpstream": 316,
   "totalMirrored": 315,
   "added": 0,
-  "updatedPins": 1,
+  "updatedPins": 8,
   "removedVersionFields": 14,
   "skipped": [
     {
@@ -46,9 +46,44 @@
   "warnings": [],
   "changes": [
     {
+      "name": "adobe-for-creativity",
+      "from": "2a1f885022c5b2942578e1279f3c944c7912a234",
+      "to": "89be673b41be2ff54aa278bf1887393b6f12e1b2"
+    },
+    {
+      "name": "aws-agents",
+      "from": "a3d724ceaeef745546240d3df0542f1c459874f2",
+      "to": "d607605503d579bd92e0ff65d920d643f16bc81c"
+    },
+    {
+      "name": "aws-agents-for-devsecops",
+      "from": "a3d724ceaeef745546240d3df0542f1c459874f2",
+      "to": "d607605503d579bd92e0ff65d920d643f16bc81c"
+    },
+    {
+      "name": "aws-core",
+      "from": "a3d724ceaeef745546240d3df0542f1c459874f2",
+      "to": "d607605503d579bd92e0ff65d920d643f16bc81c"
+    },
+    {
+      "name": "aws-data-analytics",
+      "from": "a3d724ceaeef745546240d3df0542f1c459874f2",
+      "to": "d607605503d579bd92e0ff65d920d643f16bc81c"
+    },
+    {
+      "name": "aws-startup-advisor",
+      "from": "a3d724ceaeef745546240d3df0542f1c459874f2",
+      "to": "d607605503d579bd92e0ff65d920d643f16bc81c"
+    },
+    {
+      "name": "hyperframes",
+      "from": "2d96e28ff3a39d8369ae182e387bc4883cb0f5d5",
+      "to": "75bee638ed274197d31ada73945b4f3e055acb32"
+    },
+    {
       "name": "prisma",
       "from": "2fda6e0a409c8ece047acc77989c4df9ce123977",
-      "to": "2d56f3463168c1c74f6af5b3fc68565803b446a1"
+      "to": "6d08233e82a71e5e0ef14db415f776fa25d9c7a6"
     }
   ]
 }
